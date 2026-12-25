@@ -1,1 +1,1 @@
-Welcome to [Junho Park](https://redorangeyellowy.github.io/)'s world.
+Welcome to [Junho](https://redorangeyellowy.github.io/)'s world.
